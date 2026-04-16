@@ -1,0 +1,86 @@
+[
+  {
+    "paper_id": "paper_01",
+    "question": "What is the main idea behind hallucination basins in this paper?"
+  },
+  {
+    "paper_id": "paper_01",
+    "question": "How do factoid tasks differ from generation tasks in terms of basin structure?"
+  },
+  {
+    "paper_id": "paper_01",
+    "question": "What is meant by a reference state in the hallucination basin framework?"
+  },
+  {
+    "paper_id": "paper_01",
+    "question": "How does geometry-aware steering reduce hallucinations?"
+  },
+  {
+    "paper_id": "paper_01",
+    "question": "What role does answer cardinality play in hallucination formation?"
+  },
+    {
+    "paper_id": "paper_02",
+    "question": "What problem does the SUMMIR framework aim to solve?"
+  },
+  {
+    "paper_id": "paper_02",
+    "question": "What steps are included in the proposed LLM-based sports insight pipeline?"
+  },
+  {
+    "paper_id": "paper_02",
+    "question": "How does the system detect hallucinations in generated insights?"
+  },
+  {
+    "paper_id": "paper_02",
+    "question": "What is the role of the SUMMIR ranking model?"
+  },
+    {
+    "paper_id": "paper_03",
+    "question": "What problem does entangled steering cause in hallucination mitigation?"
+  },
+  {
+    "paper_id": "paper_03",
+    "question": "What is the main idea behind the MESA framework?"
+  },
+  {
+    "paper_id": "paper_03",
+    "question": "How does MESA preserve generation behavior while reducing hallucinations?"
+  },
+  {
+    "paper_id": "paper_03",
+    "question": "What are the limitations of previous latent space steering methods?"
+  },
+    {
+    "paper_id": "paper_04",
+    "question": "What is meant by RAG gain in this paper?"
+  },
+  {
+    "paper_id": "paper_04",
+    "question": "Why might RAG not always improve performance?"
+  },
+  {
+    "paper_id": "paper_04",
+    "question": "What types of predictors are evaluated for predicting RAG gain?"
+  },
+  {
+    "paper_id": "paper_04",
+    "question": "What factors influence the usefulness of retrieved content?"
+  },
+    {
+    "paper_id": "paper_05",
+    "question": "What are the four primary security surfaces in the RAG pipeline?"
+  },
+  {
+    "paper_id": "paper_05",
+    "question": "What is meant by knowledge-substrate corruption?"
+  },
+  {
+    "paper_id": "paper_05",
+    "question": "What are the main stages of the RAG workflow?"
+  },
+  {
+    "paper_id": "paper_05",
+    "question": "How does retrieval introduce new security risks?"
+  }
+]

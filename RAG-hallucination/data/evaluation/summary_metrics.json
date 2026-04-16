@@ -1,0 +1,67 @@
+{
+  "baseline": {
+    "method": "baseline",
+    "num_questions": 21,
+    "refusal_count": 1,
+    "refusal_rate": 0.048,
+    "avg_answer_word_count": 55.33,
+    "evidence_count": 0,
+    "evidence_rate": 0.0,
+    "verification_format_count": 0,
+    "verification_format_rate": 0.0,
+    "verification_supported_count": 0,
+    "verification_supported_rate": 0.0
+  },
+  "strict_grounding": {
+    "method": "strict_grounding",
+    "num_questions": 21,
+    "refusal_count": 0,
+    "refusal_rate": 0.0,
+    "avg_answer_word_count": 44.48,
+    "evidence_count": 0,
+    "evidence_rate": 0.0,
+    "verification_format_count": 0,
+    "verification_format_rate": 0.0,
+    "verification_supported_count": 0,
+    "verification_supported_rate": 0.0
+  },
+  "citation_enforced": {
+    "method": "citation_enforced",
+    "num_questions": 21,
+    "refusal_count": 1,
+    "refusal_rate": 0.048,
+    "avg_answer_word_count": 56.48,
+    "evidence_count": 21,
+    "evidence_rate": 1.0,
+    "verification_format_count": 0,
+    "verification_format_rate": 0.0,
+    "verification_supported_count": 0,
+    "verification_supported_rate": 0.0
+  },
+  "confidence_refusal": {
+    "method": "confidence_refusal",
+    "num_questions": 21,
+    "refusal_count": 6,
+    "refusal_rate": 0.286,
+    "avg_answer_word_count": 40.71,
+    "evidence_count": 0,
+    "evidence_rate": 0.0,
+    "verification_format_count": 0,
+    "verification_format_rate": 0.0,
+    "verification_supported_count": 0,
+    "verification_supported_rate": 0.0
+  },
+  "self_verification": {
+    "method": "self_verification",
+    "num_questions": 21,
+    "refusal_count": 0,
+    "refusal_rate": 0.0,
+    "avg_answer_word_count": 89,
+    "evidence_count": 0,
+    "evidence_rate": 0.0,
+    "verification_format_count": 21,
+    "verification_format_rate": 1.0,
+    "verification_supported_count": 21,
+    "verification_supported_rate": 1.0
+  }
+}

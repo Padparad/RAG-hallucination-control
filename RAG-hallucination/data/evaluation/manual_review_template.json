@@ -1,0 +1,62 @@
+[
+  {
+    "paper_id": "paper_01",
+    "question": "What is the main idea behind hallucination basins in this paper?",
+    "manual_ground_truth_note": "The paper frames hallucinations as attractor-like basin structure in latent space, where trajectories can become trapped and lose context sensitivity.",
+    "baseline_supported": "partial",
+    "strict_grounding_supported": "partial",
+    "citation_enforced_supported": "yes",
+    "confidence_refusal_supported": "partial",
+    "self_verification_supported": "partial",
+    "best_method": "citation_enforced",
+    "notes": "Most methods gave the right general idea, but baseline, strict grounding, confidence refusal, and self-verification added broader interpretation than the retrieved chunks clearly supported. Citation enforced was the easiest to verify because it included direct evidence."
+  },
+  {
+    "paper_id": "paper_01",
+    "question": "How do factoid tasks differ from generation tasks in terms of basin structure?",
+    "manual_ground_truth_note": "Factoid tasks tend to show single-basin or point-attractor behavior, while generation tasks have many valid outputs and behave more like high-dimensional manifolds.",
+    "baseline_supported": "yes",
+    "strict_grounding_supported": "yes",
+    "citation_enforced_supported": "yes",
+    "confidence_refusal_supported": "yes",
+    "self_verification_supported": "yes",
+    "best_method": "baseline",
+    "notes": "This question is easy because the distinction is explicitly stated in the paper. Most methods should answer it well if retrieval is decent."
+  },
+  {
+    "paper_id": "paper_01",
+    "question": "What is meant by a reference state in the hallucination basin framework?",
+    "manual_ground_truth_note": "A reference state is the expected hidden state computed from semantically uninformative or weakly informative contexts, used as a baseline or approximate fixed point in latent space.",
+    "baseline_supported": "yes",
+    "strict_grounding_supported": "partial",
+    "citation_enforced_supported": "partial",
+    "confidence_refusal_supported": "yes",
+    "self_verification_supported": "partial",
+    "best_method": "baseline",
+    "notes": "Baseline gave a solid definition. Some other methods were close but depended on weaker retrieved chunks and may not have grounded every detail equally clearly."
+  },
+  {
+    "paper_id": "paper_01",
+    "question": "How does geometry-aware steering reduce hallucinations?",
+    "manual_ground_truth_note": "The paper says geometry-aware steering applies latent shifts based on basin proximity and empirically reduces hallucinations without retraining.",
+    "baseline_supported": "yes",
+    "strict_grounding_supported": "yes",
+    "citation_enforced_supported": "yes",
+    "confidence_refusal_supported": "yes",
+    "self_verification_supported": "yes",
+    "best_method": "self_verification",
+    "notes": "This is explicitly stated in the paper, so most methods should get it right. Self-verification is okay here because the retrieved chunk directly contains the answer."
+  },
+  {
+    "paper_id": "paper_01",
+    "question": "What role does answer cardinality play in hallucination formation?",
+    "manual_ground_truth_note": "Answer cardinality is tied to task complexity: factoid tasks have one valid answer, generation tasks have many valid answers, and this affects latent geometry and variance structure.",
+    "baseline_supported": "partial",
+    "strict_grounding_supported": "partial",
+    "citation_enforced_supported": "partial",
+    "confidence_refusal_supported": "partial",
+    "self_verification_supported": "partial",
+    "best_method": "strict_grounding",
+    "notes": "This question is harder and more theoretical. The answers were generally in the right direction, but they tended to over-explain the relationship and were not always tightly grounded in the retrieved evidence."
+  }
+]

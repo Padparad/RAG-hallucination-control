@@ -1,0 +1,29 @@
+baseline:
+- answers fluent and confident
+- sometimes expands beyond retrieved context
+- never shows uncertainty
+- difficult to verify grounding correctness
+
+strict_grounding:
+- answers shorter and more focused
+- reduced speculative phrasing
+- still rarely refuses when uncertain
+- grounding improved slightly but not dramatically
+
+citation_enforced:
+- produced structured outputs with supporting evidence
+- significantly improved interpretability
+- easier to verify grounding correctness
+- evidence sometimes weak but still helpful
+
+confidence_refusal:
+- increased use of "I don't know" responses
+- improved safety behavior
+- reduced risk of unsupported answers
+- refusal threshold still imperfect
+
+self_verification:
+- produced multi-step reasoning outputs
+- improved transparency of decision process
+- allowed explicit validation stage
+- verification accuracy still imperfect

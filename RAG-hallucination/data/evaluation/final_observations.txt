@@ -1,0 +1,20 @@
+Overall Findings:
+
+1. Baseline responses were fluent but rarely refused uncertain queries (4.8% refusal rate).
+
+2. Strict grounding reduced verbosity (average length decreased from 55 to 44 words) but did not significantly increase refusal behavior.
+
+3. Citation-enforced prompting achieved a 100% evidence inclusion rate, improving transparency and traceability of answers.
+
+4. Confidence-refusal prompting significantly increased refusal behavior (28.6%), demonstrating improved conservative answering.
+
+5. Self-verification introduced structured reasoning outputs but consistently marked answers as supported, suggesting limited critical validation capability.
+
+Most Effective Methods:
+
+- Confidence_refusal showed the strongest behavioral change in reducing unsupported responses.
+- Citation_enforced showed the strongest improvement in answer transparency.
+
+Least Effective Method:
+
+- Strict_grounding primarily affected style rather than correctness or refusal behavior.

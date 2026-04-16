@@ -1,0 +1,10 @@
+paper_01: Hallucination Basins: A Dynamic Framework for Understanding and Controlling LLM Hallucinations
+paper_02: SUMMIR: A Hallucination-Aware Framework for Ranking Sports Insights from LLMs
+paper_03: Mitigating Entangled Steering in Large Vision-Language Models for Hallucination Reduction
+paper_04: RAG PERFORMANCE PREDICTION FOR QUESTION ANSWERING
+paper_05: Securing Retrieval-Augmented Generation: A Taxonomy of Attacks, Defenses, and Future Directions
+paper_06: Noise-Aware In-Context Learning for Hallucination Mitigation in ALLMs
+paper_07: A Policy-Aware Edge LLM-RAG Framework for Internet of Battlefield Things Mission Orchestration
+paper_08: VISOR: Agentic Visual Retrieval-Augmented Generation via Iterative Search and Over-horizon Reasoning
+paper_09: Unmasking Hallucinations: A Causal GraphAttention Perspective on Factual Reliability in Large Language Models
+paper_10: Retrieval Augmented Conversational Recommendation with Reinforcement Learning
